@@ -1,0 +1,5 @@
+name: "muse-ai-skills-index"
+title: "Muse 内置技能索引"
+description: "对照 Muse 内置技能快照仓库 win4r/MuseAI-Skills 的索引，查某个技能是否已内置、去哪里读原文、以及它和系统技能的关系。"
+category: "Work and knowledge"
+include_in_prompt: false

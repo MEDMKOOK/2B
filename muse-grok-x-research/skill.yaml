@@ -1,0 +1,5 @@
+name: "muse-grok-x-research"
+title: "通过 Grok Build 搜索 X"
+description: "通过本地安装的 Grok Build 命令行工具的 x_search 搜索 X 上的公开帖子、反应和话题讨论，适用于想知道 X 上对某个产品、帖子、公告或账号的说法时。"
+category: "Work and knowledge"
+include_in_prompt: false

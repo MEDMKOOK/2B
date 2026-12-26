@@ -1,0 +1,5 @@
+name: "scrapling"
+title: "Scrapling 网页数据采集"
+description: "用 Scrapling 采集公开网页，做单页调研、内容提取、价格监控和批量爬取。"
+category: "Work and knowledge"
+include_in_prompt: false

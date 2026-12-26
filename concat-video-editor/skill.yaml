@@ -1,0 +1,5 @@
+name: "concat-video-editor"
+title: "Concat 视频编辑器"
+description: "用开源本地视频编辑器 Concat 做剪辑，或让 AI agent 通过内置 MCP 服务器直接操控剪辑。"
+category: "Work and knowledge"
+include_in_prompt: false

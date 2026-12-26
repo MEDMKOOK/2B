@@ -1,0 +1,5 @@
+name: "nuwa-skill"
+title: "女娲 Skill：把高手思维蒸馏成专属智囊团"
+description: "把任意公众人物的思维方式蒸馏成可装进 AI 工具的人物视角技能，用芒格、乔布斯、MrBeast 等人的框架分析内容、产品与职业决策。"
+category: "Work and knowledge"
+include_in_prompt: false

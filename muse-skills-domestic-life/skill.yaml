@@ -1,0 +1,5 @@
+name: "muse-skills-domestic-life"
+title: "Muse 国内生活技能库"
+description: "用 jasonbitsmith/muse-skills 里的中文做法处理国内生活琐事，包括保价盯价、账单分类、12306 候补、内容创作和工作提醒，适合在南京做内容、活动和营销的马帅使用。"
+category: "Travel and local plans"
+include_in_prompt: false
