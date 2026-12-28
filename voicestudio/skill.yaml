@@ -1,0 +1,5 @@
+name: "voicestudio"
+title: "VoiceStudio 本地语音工作室"
+description: "用开源本地语音工具 VoiceStudio 做语音合成、声音设计、视频配音、听写转录和有声书，适用于电脑到位后在 Mac 上跑本地语音任务，或先用 iPhone 预览版试基础功能时。"
+category: "Work and knowledge"
+include_in_prompt: false
